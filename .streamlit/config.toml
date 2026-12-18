@@ -1,0 +1,84 @@
+# SecureCode AI — Cohesive AppSec Dashboard Theme (Streamlit 1.68+)
+
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+codeFontSize = "0.85rem"
+headingFontSizes = ["28px", "22px", "18px", "15px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 700
+baseRadius = "10px"
+buttonRadius = "8px"
+linkUnderline = false
+showSidebarBorder = true
+paddingTop = "1.25rem"
+paddingBottom = "2.5rem"
+
+[theme.light]
+primaryColor = "#1D4ED8"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+codeBackgroundColor = "#F1F5F9"
+codeTextColor = "#0F172A"
+linkColor = "#1D4ED8"
+redColor = "#DC2626"
+orangeColor = "#D97706"
+yellowColor = "#CA8A04"
+greenColor = "#059669"
+blueColor = "#1D4ED8"
+violetColor = "#6D28D9"
+grayColor = "#475569"
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+dataframeHeaderTextColor = "#0F172A"
+chartCategoricalColors = ["#1D4ED8", "#059669", "#D97706", "#DC2626", "#6D28D9", "#0891B2", "#475569"]
+
+[theme.light.sidebar]
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F1F5F9"
+codeBackgroundColor = "#1E293B"
+codeTextColor = "#E2E8F0"
+borderColor = "#334155"
+primaryColor = "#3B82F6"
+linkColor = "#93C5FD"
+paddingTop = "1.25rem"
+paddingBottom = "1.5rem"
+
+[theme.dark]
+primaryColor = "#3B82F6"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#111827"
+textColor = "#F1F5F9"
+borderColor = "#1E293B"
+codeBackgroundColor = "#1E293B"
+codeTextColor = "#E2E8F0"
+linkColor = "#93C5FD"
+redColor = "#EF4444"
+orangeColor = "#F59E0B"
+yellowColor = "#EAB308"
+greenColor = "#10B981"
+blueColor = "#3B82F6"
+violetColor = "#8B5CF6"
+grayColor = "#94A3B8"
+dataframeBorderColor = "#1E293B"
+dataframeHeaderBackgroundColor = "#1E293B"
+dataframeHeaderTextColor = "#F8FAFC"
+chartCategoricalColors = ["#3B82F6", "#10B981", "#F59E0B", "#EF4444", "#8B5CF6", "#06B6D4", "#94A3B8"]
+
+[theme.dark.sidebar]
+backgroundColor = "#070B14"
+secondaryBackgroundColor = "#111827"
+textColor = "#F1F5F9"
+codeBackgroundColor = "#1E293B"
+codeTextColor = "#E2E8F0"
+borderColor = "#1E293B"
+primaryColor = "#3B82F6"
+linkColor = "#93C5FD"
+paddingTop = "1.25rem"
+paddingBottom = "1.5rem"
