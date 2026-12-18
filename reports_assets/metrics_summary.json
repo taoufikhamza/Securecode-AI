@@ -1,0 +1,326 @@
+{
+  "best_model_name": "TF-IDF + LinearSVC (calibrated)",
+  "comparison": [
+    {
+      "Modèle": "Baseline SAST (règles)",
+      "CV_Macro_F1_mean": null,
+      "CV_Macro_F1_std": null,
+      "Accuracy": 0.6762,
+      "Macro_F1": 0.6809,
+      "Weighted_F1": 0.6418,
+      "SAFE_False_Positives": 184,
+      "SAFE_FPR": 0.6715,
+      "Latency_ms_per_sample": 1.192
+    },
+    {
+      "Modèle": "TF-IDF + LogisticRegression",
+      "CV_Macro_F1_mean": 0.9149,
+      "CV_Macro_F1_std": 0.0378,
+      "Accuracy": 0.9304,
+      "Macro_F1": 0.9283,
+      "Weighted_F1": 0.9305,
+      "SAFE_False_Positives": 44,
+      "SAFE_FPR": 0.1606,
+      "Latency_ms_per_sample": 1.459
+    },
+    {
+      "Modèle": "TF-IDF + LinearSVC (calibrated)",
+      "CV_Macro_F1_mean": 0.9374,
+      "CV_Macro_F1_std": 0.0383,
+      "Accuracy": 0.9622,
+      "Macro_F1": 0.9666,
+      "Weighted_F1": 0.9624,
+      "SAFE_False_Positives": 18,
+      "SAFE_FPR": 0.0657,
+      "Latency_ms_per_sample": 1.505
+    },
+    {
+      "Modèle": "TF-IDF + RandomForest",
+      "CV_Macro_F1_mean": 0.8987,
+      "CV_Macro_F1_std": 0.0546,
+      "Accuracy": 0.9334,
+      "Macro_F1": 0.9372,
+      "Weighted_F1": 0.9326,
+      "SAFE_False_Positives": 41,
+      "SAFE_FPR": 0.1496,
+      "Latency_ms_per_sample": 1.648
+    }
+  ],
+  "best_model_per_class": [
+    {
+      "Classe": "SAFE",
+      "Support": 274,
+      "Precision": 0.9734,
+      "Recall": 0.9343,
+      "F1": 0.9534,
+      "FP": 7,
+      "FPR": 0.0181
+    },
+    {
+      "Classe": "CWE-78",
+      "Support": 82,
+      "Precision": 0.9877,
+      "Recall": 0.9756,
+      "F1": 0.9816,
+      "FP": 1,
+      "FPR": 0.0017
+    },
+    {
+      "Classe": "CWE-79",
+      "Support": 149,
+      "Precision": 1.0,
+      "Recall": 0.9732,
+      "F1": 0.9864,
+      "FP": 0,
+      "FPR": 0.0
+    },
+    {
+      "Classe": "CWE-89",
+      "Support": 156,
+      "Precision": 0.9012,
+      "Recall": 0.9936,
+      "F1": 0.9451,
+      "FP": 17,
+      "FPR": 0.0337
+    }
+  ],
+  "sast_per_class": [
+    {
+      "Classe": "SAFE",
+      "Support": 274,
+      "Precision": 0.8911,
+      "Recall": 0.3285,
+      "F1": 0.48,
+      "FP": 11,
+      "FPR": 0.0284
+    },
+    {
+      "Classe": "CWE-78",
+      "Support": 82,
+      "Precision": 0.562,
+      "Recall": 0.939,
+      "F1": 0.7032,
+      "FP": 60,
+      "FPR": 0.1036
+    },
+    {
+      "Classe": "CWE-79",
+      "Support": 149,
+      "Precision": 0.6134,
+      "Recall": 0.9799,
+      "F1": 0.7545,
+      "FP": 92,
+      "FPR": 0.1797
+    },
+    {
+      "Classe": "CWE-89",
+      "Support": 156,
+      "Precision": 0.7243,
+      "Recall": 0.859,
+      "F1": 0.7859,
+      "FP": 51,
+      "FPR": 0.101
+    }
+  ],
+  "cross_dataset": [
+    {
+      "Train source": "nist_juliet_java",
+      "Test source": "owasp_benchmark",
+      "Test n": 1209,
+      "Accuracy": 0.3474,
+      "Macro_F1": 0.2104,
+      "Weighted_F1": 0.2957,
+      "SAFE_False_Positives": 349,
+      "SAFE_FPR": 0.6177
+    },
+    {
+      "Train source": "owasp_benchmark",
+      "Test source": "nist_juliet_java",
+      "Test n": 1434,
+      "Accuracy": 0.7134,
+      "Macro_F1": 0.7551,
+      "Weighted_F1": 0.7205,
+      "SAFE_False_Positives": 276,
+      "SAFE_FPR": 0.5208
+    }
+  ],
+  "top_tokens_lr": {
+    "CWE-78": [
+      [
+        "osCommand",
+        0.837
+      ],
+      [
+        "cmd",
+        0.799
+      ],
+      [
+        "p",
+        0.796
+      ],
+      [
+        "c",
+        0.784
+      ],
+      [
+        "System .",
+        0.77
+      ],
+      [
+        "System",
+        0.77
+      ],
+      [
+        "args",
+        0.697
+      ],
+      [
+        "Runtime",
+        0.68
+      ],
+      [
+        "Utils",
+        0.674
+      ],
+      [
+        "Utils .",
+        0.674
+      ]
+    ],
+    "CWE-79": [
+      [
+        "preparedStatement",
+        1.174
+      ],
+      [
+        "{ connection",
+        0.76
+      ],
+      [
+        "preparedStatement =",
+        0.76
+      ],
+      [
+        "preparedStatement .",
+        0.76
+      ],
+      [
+        "> handlerMethod",
+        0.757
+      ],
+      [
+        "getTheParameter (",
+        0.695
+      ],
+      [
+        "getTheParameter",
+        0.695
+      ],
+      [
+        ". getTheParameter",
+        0.695
+      ],
+      [
+        "br",
+        0.673
+      ],
+      [
+        "br >",
+        0.673
+      ]
+    ],
+    "CWE-89": [
+      [
+        "+ );",
+        1.67
+      ],
+      [
+        "name =",
+        1.465
+      ],
+      [
+        "= +",
+        1.228
+      ],
+      [
+        "Statement",
+        1.152
+      ],
+      [
+        "(( /",
+        1.13
+      ],
+      [
+        "/ )",
+        1.13
+      ],
+      [
+        "sql",
+        1.118
+      ],
+      [
+        "data +",
+        0.952
+      ],
+      [
+        ". createStatement",
+        0.941
+      ],
+      [
+        "createStatement ();",
+        0.941
+      ]
+    ],
+    "SAFE": [
+      [
+        "= litVal",
+        4.141
+      ],
+      [
+        "litVal ;",
+        4.141
+      ],
+      [
+        "(( )",
+        2.906
+      ],
+      [
+        "litVal",
+        2.25
+      ],
+      [
+        "getTheValue (",
+        1.721
+      ],
+      [
+        "getTheValue",
+        1.721
+      ],
+      [
+        ". getTheValue",
+        1.721
+      ],
+      [
+        "name =?",
+        1.688
+      ],
+      [
+        "=? );",
+        1.688
+      ],
+      [
+        "your uncle",
+        1.603
+      ]
+    ]
+  },
+  "patch_validation_rate": 1.0,
+  "lab_tests_before": {
+    "passed": 1,
+    "total": 4
+  },
+  "lab_tests_after": {
+    "passed": 4,
+    "total": 4
+  }
+}

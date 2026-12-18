@@ -1,0 +1,46 @@
+{
+  "total_samples": 2643,
+  "train_samples": 1982,
+  "test_samples": 661,
+  "n_unique_groups": 1311,
+  "group_overlap_train_test": 0,
+  "hash_overlap_train_test": 0,
+  "by_source": {
+    "nist_juliet_java": 1434,
+    "owasp_benchmark": 1209
+  },
+  "by_label": {
+    "SAFE": 1095,
+    "CWE-89": 622,
+    "CWE-79": 596,
+    "CWE-78": 330
+  },
+  "by_split_and_label": {
+    "train": {
+      "SAFE": 821,
+      "CWE-89": 466,
+      "CWE-79": 447,
+      "CWE-78": 248
+    },
+    "test": {
+      "SAFE": 274,
+      "CWE-89": 156,
+      "CWE-79": 149,
+      "CWE-78": 82
+    }
+  },
+  "by_source_and_label": {
+    "nist_juliet_java": {
+      "SAFE": 530,
+      "CWE-89": 350,
+      "CWE-79": 350,
+      "CWE-78": 204
+    },
+    "owasp_benchmark": {
+      "SAFE": 565,
+      "CWE-89": 272,
+      "CWE-79": 246,
+      "CWE-78": 126
+    }
+  }
+}
