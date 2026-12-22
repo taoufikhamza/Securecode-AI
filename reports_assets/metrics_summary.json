@@ -10,7 +10,7 @@
       "Weighted_F1": 0.6418,
       "SAFE_False_Positives": 184,
       "SAFE_FPR": 0.6715,
-      "Latency_ms_per_sample": 1.192
+      "Latency_ms_per_sample": 1.217
     },
     {
       "Modèle": "TF-IDF + LogisticRegression",
@@ -21,7 +21,7 @@
       "Weighted_F1": 0.9305,
       "SAFE_False_Positives": 44,
       "SAFE_FPR": 0.1606,
-      "Latency_ms_per_sample": 1.459
+      "Latency_ms_per_sample": 1.367
     },
     {
       "Modèle": "TF-IDF + LinearSVC (calibrated)",
@@ -32,7 +32,7 @@
       "Weighted_F1": 0.9624,
       "SAFE_False_Positives": 18,
       "SAFE_FPR": 0.0657,
-      "Latency_ms_per_sample": 1.505
+      "Latency_ms_per_sample": 1.429
     },
     {
       "Modèle": "TF-IDF + RandomForest",
@@ -43,7 +43,7 @@
       "Weighted_F1": 0.9326,
       "SAFE_False_Positives": 41,
       "SAFE_FPR": 0.1496,
-      "Latency_ms_per_sample": 1.648
+      "Latency_ms_per_sample": 3.163
     }
   ],
   "best_model_per_class": [

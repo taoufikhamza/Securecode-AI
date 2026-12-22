@@ -7,12 +7,18 @@ __pycache__/
 .venv/
 venv/
 
-# Large raw downloaded archives (reproducible via scripts/prepare_data.py)
-data/raw/*.zip
-data/raw/*.part
+# Raw downloaded archives & local raw files (reproducible via scripts/prepare_data.py)
+data/raw/
 
 # Runtime logs & temp files
 logs/*.jsonl
 *.log
 .DS_Store
 Thumbs.db
+
+# Academic documents, reports & presentations (excluded from repository)
+*.pdf
+*.pptx
+report/
+CAHIER_DES_CHARGES_SECURECODE_AI.md
+scripts/build_presentation.py
