@@ -16,9 +16,11 @@ logs/*.jsonl
 .DS_Store
 Thumbs.db
 
-# Academic documents, reports & presentations (excluded from repository)
+# Other academic documents & source build files (excluded from repository)
 *.pdf
+!rapport_securecode_ai.pdf
 *.pptx
+!Presentation_SecureCode_AI_corrigee.pptx
 report/
 CAHIER_DES_CHARGES_SECURECODE_AI.md
 scripts/build_presentation.py

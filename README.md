@@ -105,6 +105,8 @@ Securecode-AI/
 ├── tests/
 │   ├── test_lab_security.py           # Tests de sécurité avant / après sur le labo Python
 │   └── test_securecode_engine.py      # Tests unitaires et d'intégration du moteur
+├── Presentation_SecureCode_AI_corrigee.pptx # Présentation de soutenance
+├── rapport_securecode_ai.pdf                # Rapport final du projet
 ├── requirements.txt
 └── README.md
 ```
